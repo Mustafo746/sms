@@ -1,0 +1,12 @@
+l4HehKZNBXA098ritZ3227OJeyZOELuRWmcWXptp
+
+mustafoilkhamov24@gmail.com
+
+
+{
+    "message": "token_generated",
+    "data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzAxNzQxOTgsImlhdCI6MTc2NzU4MjE5OCwicm9sZSI6InRlc3QiLCJzaWduIjoiZTc1MGU3NThkOTE2Y2JiYmIzM2I5ODdkODM4ZDk5OWMwYWM5YWEyMTM3ZjFmYTdiNDBiNzg1MzI0MDczNGQwMCIsInN1YiI6IjEzODg1In0.Mn8Cxg2igA08o-fkIyF4BRVG1F4esKwZG5Xc0qXMkdM"
+    },
+    "token_type": "bearer"
+}
